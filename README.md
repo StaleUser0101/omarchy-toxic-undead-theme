@@ -105,8 +105,10 @@ On this build the Git installer retains [shell.toml](shell.toml) and [keyboard.r
 Created and maintained by **StaleUser0101**. The six wallpaper illustrations were made with OpenAI image generation. No exclusive copyright is claimed over purely AI-generated material.
 
 - **Configuration, supporting code and documentation text** by the project are licensed under [MIT](LICENSE).
-- **Desktop and UHD wallpapers** have [proposed CC BY 4.0 terms](docs/ARTWORK.md) limited to rights StaleUser0101 holds and can license. The proposal is pending approval. It excludes third-party trademarks, branding and other third-party intellectual property. Screenshots and palette graphics are outside the proposal.
+- **Desktop and UHD wallpapers** are licensed under [CC BY 4.0](docs/ARTWORK.md) only for rights StaleUser0101 holds and can license. Third-party trademarks, branding and other third-party intellectual property are excluded, as are screenshots and palette graphics.
 
-Omarchy Undead adapts the Omarchy Plymouth wordmark. Permission to distribute the modified wordmark is pending. Thanks to [Omarchy](https://omarchy.org/manual/making-your-own-theme/) for the desktop, theme system and Arcade icons.
+**Distribution of the complete collection remains on hold.** Omarchy Undead adapts the Omarchy Plymouth wordmark. The maintainer reports requesting permission by email. Authorization to distribute the modified wordmark is pending.
+
+Thanks to [Omarchy](https://omarchy.org/manual/making-your-own-theme/) for the desktop, theme system and Arcade icons.
 
 Toxic Undead is an unofficial community theme for Omarchy. It is not affiliated with, sponsored by, or endorsed by the Omarchy Foundation. Omarchy branding and trademarks remain the property of their respective rights holders.

@@ -1,14 +1,12 @@
 # Toxic Undead artwork and credits
 
-## Proposed license awaiting approval
+## Wallpaper license
 
-**Draft only.** This notice grants no rights yet. Distribution of the modified Omarchy wordmark is pending separate permission. The disclaimer below does not supply that permission.
+StaleUser0101 licenses the six Toxic Undead wallpapers in their desktop and UHD editions under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) solely to the extent of the copyright and similar rights that StaleUser0101 holds and has authority to license. All third-party trademarks, branding and other third-party intellectual property are excluded, including the Omarchy name, logos and wordmark, even where modified. No exclusive copyright is claimed over purely AI-generated material.
 
-> StaleUser0101 offers the six Toxic Undead wallpapers in their desktop and UHD editions under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) solely to the extent of the copyright and similar rights that StaleUser0101 holds and has authority to license. All third-party trademarks, branding and other third-party intellectual property are excluded, including the Omarchy name, logos and wordmark, even where modified. No exclusive copyright is claimed over purely AI-generated material.
+The license covers Undead Host, Rotline Gang, Toxic Ruin, Necro Signal, Graveyard Mutants and Omarchy Undead. It excludes screenshots, palette graphics and separately owned elements such as application icons. Original project configuration, supporting code and documentation text remain under MIT.
 
-The proposal covers Undead Host, Rotline Gang, Toxic Ruin, Necro Signal, Graveyard Mutants and Omarchy Undead. It excludes screenshots, palette graphics and separately owned elements such as application icons. Original project configuration, supporting code and documentation text remain under MIT.
-
-## Reuse under the proposed terms
+## Attribution and reuse
 
 CC BY 4.0 allows sharing and adaptation of covered material, including commercial use. When sharing, credit StaleUser0101, link to the license, retain supplied notices and source links where reasonably practicable, and indicate changes, including prior modifications. Do not imply endorsement or impose additional restrictions on the licensed rights. The [legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en) governs. No license is needed for public domain elements or uses allowed by law.
 
@@ -18,7 +16,15 @@ Suggested credit for an unchanged edition, replacing the bracketed title and upd
 
 ## Production and branding
 
-The six illustrations were created with OpenAI image generation. Desktop exports add a dark upper margin. UHD exports use Lanczos enlargement and light sharpening from 2016 × 1134 or 1672 × 941 PNGs.
+The maintainer confirms that all six illustrations were created with OpenAI image generation through Codex using their personal ChatGPT Plus account. The maintainer reports that the standard Omarchy wordmark was the only third-party copyrighted artwork supplied as a reference.
+
+Archived production notes identify OpenAI and the Plymouth wordmark. The account and full reference history are based on the maintainer’s confirmation.
+
+Desktop exports add a dark upper margin. UHD exports use Lanczos enlargement and light sharpening from 2016 × 1134 or 1672 × 941 PNGs.
+
+## Distribution of the complete collection
+
+**Wordmark permission is pending.** The maintainer reports emailing Omarchy to request permission to distribute the modified wordmark. No grant has been received. Public distribution of the complete theme and UHD collection remains on hold. Neither the CC BY 4.0 license nor the community disclaimer grants permission for the wordmark.
 
 Omarchy Undead references the [Omarchy](https://github.com/omacom/omarchy) Plymouth wordmark. The launcher screenshot shows Arcade icons. No standalone icon files ship here. See the [Omarchy brand notice](https://omarchy.org/brand/).
 
