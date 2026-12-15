@@ -12,7 +12,7 @@ CC BY 4.0 allows sharing and adaptation of covered material, including commercia
 
 Suggested credit for an unchanged edition, replacing the bracketed title and updating the change statement as appropriate:
 
-> “[Wallpaper title]” from Toxic Undead by StaleUser0101, created with OpenAI image generation. Unchanged release edition. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies only to licensable maintainer contributions. Third-party material excluded.
+> “[Wallpaper title]” from [Toxic Undead](https://github.com/StaleUser0101/omarchy-toxic-undead-theme) by StaleUser0101, created with OpenAI image generation. Unchanged release edition. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies only to licensable maintainer contributions. Third-party material excluded.
 
 ## Production and branding
 
@@ -24,7 +24,7 @@ Desktop exports add a dark upper margin. UHD exports use Lanczos enlargement and
 
 ## Distribution of the complete collection
 
-**Wordmark permission is pending.** The maintainer reports emailing Omarchy to request permission to distribute the modified wordmark. No grant has been received. Public distribution of the complete theme and UHD collection remains on hold. Neither the CC BY 4.0 license nor the community disclaimer grants permission for the wordmark.
+The maintainer confirms written permission to distribute the modified Omarchy wordmark as part of this free community theme and its optional wallpaper collection. This permission is limited to the requested use. It transfers no trademark rights and grants no general permission to modify or sublicense Omarchy branding. Neither project license covers the wordmark.
 
 Omarchy Undead references the [Omarchy](https://github.com/omacom/omarchy) Plymouth wordmark. The launcher screenshot shows Arcade icons. No standalone icon files ship here. See the [Omarchy brand notice](https://omarchy.org/brand/).
 

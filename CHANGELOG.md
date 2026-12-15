@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 — Initial public release (candidate)
+## 1.0.0 — Initial public release
 
 - Six original zombie wallpapers in a mature horror-comic style, including the custom undead Omarchy wordmark.
 - Toxic green accents and aged bone text across the native Omarchy shell, borders and complete 16-color terminal scheme.

@@ -39,11 +39,11 @@ Open any image for its full 1920 × 1200 edition.
 | :---: | :---: |
 | [![Graveyard Mutants](backgrounds/5-graveyard-mutants.jpg)](backgrounds/5-graveyard-mutants.jpg) | [![Omarchy Undead](backgrounds/6-omarchy-undead.jpg)](backgrounds/6-omarchy-undead.jpg) |
 
-The optional `toxic-undead-wallpapers-4k-v1.0.0.zip` release asset contains six 3840 × 2160 JPEGs. These 16:9 editions are upscaled from smaller generated originals. The 16:10 desktop editions include extra space above each scene.
+The optional [UHD archive](https://github.com/StaleUser0101/omarchy-toxic-undead-theme/releases/tag/v1.0.0) contains six 3840 × 2160 JPEGs. These 16:9 editions are upscaled from smaller generated originals. The 16:10 desktop editions include extra space above each scene.
 
 ## Installation
 
-The intended v1.0.0 destination is `StaleUser0101/omarchy-toxic-undead-theme` on GitHub. Once published, install and activate it with Git through Omarchy.
+Install and activate Toxic Undead with the Omarchy Git installer.
 
 ```bash
 omarchy theme install https://github.com/StaleUser0101/omarchy-toxic-undead-theme
@@ -107,7 +107,7 @@ Created and maintained by **StaleUser0101**. The six wallpaper illustrations wer
 - **Configuration, supporting code and documentation text** by the project are licensed under [MIT](LICENSE).
 - **Desktop and UHD wallpapers** are licensed under [CC BY 4.0](docs/ARTWORK.md) only for rights StaleUser0101 holds and can license. Third-party trademarks, branding and other third-party intellectual property are excluded, as are screenshots and palette graphics.
 
-**Distribution of the complete collection remains on hold.** Omarchy Undead adapts the Omarchy Plymouth wordmark. The maintainer reports requesting permission by email. Authorization to distribute the modified wordmark is pending.
+Omarchy Undead adapts the Omarchy Plymouth wordmark. The maintainer confirms written permission to distribute the modified Omarchy wordmark as part of this free community theme and its optional wallpaper collection.
 
 Thanks to [Omarchy](https://omarchy.org/manual/making-your-own-theme/) for the desktop, theme system and Arcade icons.
 
