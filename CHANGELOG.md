@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — Preview Enhancement
+
+- Updated the theme switcher preview to show the ANSI palette in Foot, btop, the application launcher and all six wallpapers in Folio.
+
 ## 1.0.0 — Initial public release
 
 - Six original zombie wallpapers in a mature horror-comic style, including the custom undead Omarchy wordmark.
