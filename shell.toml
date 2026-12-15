@@ -1,0 +1,28 @@
+# The workspace glyph inherits the bar's text color.
+[bar]
+text = "#A4C639"
+
+[popups]
+background = "#141713"
+
+[notifications]
+background = "#141713"
+
+[launcher]
+selected-background = "#22271E"
+selected-background-alpha = 1.0
+selected-text = "#A4C639"
+
+[menu]
+selected-background = "#22271E"
+selected-background-alpha = 1.0
+selected-text = "#A4C639"
+
+[controls]
+focus-color = "#A4C639"
+focus-border = "#A4C639"
+focus-border-alpha = 1.0
+hover-cursor-border = "#748C36"
+
+[lock]
+placeholder = "#A39F88"

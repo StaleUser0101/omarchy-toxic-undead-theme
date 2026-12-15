@@ -1,0 +1,9 @@
+/artwork/
+/backups/
+/.cache/
+*.zip
+*.sha256
+*.bak
+*.tmp
+*~
+.DS_Store
