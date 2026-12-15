@@ -1,18 +1,28 @@
-# Artwork, permissions and credits
+# Toxic Undead artwork and credits
 
-## Proposed terms awaiting approval
+## Proposed license awaiting approval
 
-This draft grants no permission until approved. The project MIT license excludes illustrations, wallpapers, screenshots, palette graphics and third-party material.
+**Draft only.** This notice grants no rights yet. Distribution of the modified Omarchy wordmark is pending separate permission. The disclaimer below does not supply that permission.
 
-> To the extent StaleUser0101 controls the relevant rights, you may download and display the six desktop and UHD wallpapers for personal use and redistribute unchanged copies with this notice and credit to StaleUser0101. Please request permission for adaptations or commercial exploitation. No trademark rights or endorsement are granted. These terms do not limit rights you already have under applicable law.
+> StaleUser0101 offers the six Toxic Undead wallpapers in their desktop and UHD editions under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) solely to the extent of the copyright and similar rights that StaleUser0101 holds and has authority to license. All third-party trademarks, branding and other third-party intellectual property are excluded, including the Omarchy name, logos and wordmark, even where modified. No exclusive copyright is claimed over purely AI-generated material.
 
-Screenshots and palette graphics are for project documentation. No separate reuse grant is proposed for them. Third-party marks, icons and interface elements remain subject to their respective rights.
+The proposal covers Undead Host, Rotline Gang, Toxic Ruin, Necro Signal, Graveyard Mutants and Omarchy Undead. It excludes screenshots, palette graphics and separately owned elements such as application icons. Original project configuration, supporting code and documentation text remain under MIT.
 
-## Production notes
+## Reuse under the proposed terms
 
-StaleUser0101 created Toxic Undead with OpenAI image generation. The project records describe six original scenes. Desktop exports add a dark upper margin. UHD exports use Lanczos enlargement and light sharpening from 2016 × 1134 or 1672 × 941 PNGs. No claim of exclusive rights in machine-generated elements is made.
+CC BY 4.0 allows sharing and adaptation of covered material, including commercial use. When sharing, credit StaleUser0101, link to the license, retain supplied notices and source links where reasonably practicable, and indicate changes, including prior modifications. Do not imply endorsement or impose additional restrictions on the licensed rights. The [legal code](https://creativecommons.org/licenses/by/4.0/legalcode.en) governs. No license is needed for public domain elements or uses allowed by law.
 
-Omarchy Undead references the [Omarchy](https://github.com/omacom/omarchy) Plymouth wordmark. The launcher shows bundled Arcade icons. No standalone icon files ship here. The [brand notice](https://omarchy.org/brand/) reserves trademark rights. The upstream software notice follows for any covered material.
+Suggested credit for an unchanged edition, replacing the bracketed title and updating the change statement as appropriate:
+
+> “[Wallpaper title]” from Toxic Undead by StaleUser0101, created with OpenAI image generation. Unchanged release edition. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies only to licensable maintainer contributions. Third-party material excluded.
+
+## Production and branding
+
+The six illustrations were created with OpenAI image generation. Desktop exports add a dark upper margin. UHD exports use Lanczos enlargement and light sharpening from 2016 × 1134 or 1672 × 941 PNGs.
+
+Omarchy Undead references the [Omarchy](https://github.com/omacom/omarchy) Plymouth wordmark. The launcher screenshot shows Arcade icons. No standalone icon files ship here. See the [Omarchy brand notice](https://omarchy.org/brand/).
+
+Toxic Undead is an unofficial community theme for Omarchy. It is not affiliated with, sponsored by, or endorsed by the Omarchy Foundation. Omarchy branding and trademarks remain the property of their respective rights holders.
 
 ## Omarchy software notice
 
