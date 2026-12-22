@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — Theme picker preview
+
+- Reframed the preview for Omarchy’s theme picker. Four wallpapers now appear behind Foot, btop, the application launcher and Neovim.
+
 ## 1.0.1 — Preview Enhancement
 
 - Updated the theme switcher preview to show the ANSI palette in Foot, btop, the application launcher and all six wallpapers in Folio.
